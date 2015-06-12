@@ -1,4 +1,4 @@
-# Style Properties
+# Stylesheet Properties
 The following style properties are available for ogs styles.
 
 ## width
