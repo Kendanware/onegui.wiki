@@ -48,8 +48,9 @@ Type: Color
 Default: #ffffffff (white)  
 
 ## backgroundImage
-Type: Dimension  
+Type: String
 Default: none
+Path to the image.
 
 ## backgroundColor
 Type: Color  
