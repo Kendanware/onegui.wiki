@@ -36,4 +36,11 @@ Just as the name implies, values are given in pixels, much like in CSS where the
 ### Percent (%)
 A value can also be specified in percent. This usually means that the size will be a percentage size of it's parent. For instance `height: 50%`.
 
+### Percent of Height (%h)
+This allows for defining a `width` in specific which is the percentage of the `height` value in the same style. For instance if `height: 50px` and `width: 50%h`, then the width is actually `25px`. One useful application of this is when you have an item which spans the entire height of a row which is unknown and you then want the width to be the same as the height in order to create a square panel or image. In such a case you would set `height: 100%` and `width: 100%h`.
+
+### Percent of Width (%w)
+This is the same as Percentage of Height except it's of width, see above for more detailed explanation of usage.
+
+
 
