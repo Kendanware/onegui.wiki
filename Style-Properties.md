@@ -1,0 +1,56 @@
+# Style Properties
+The following style properties are available for ogs styles.
+
+## width
+Type: Dimension  
+Default: 100%  
+Specify width of a component
+
+## height
+Type: Dimension  
+Default: 100%  
+Specify height of a component
+
+## marginLeft
+Type: Dimension  
+Default: 0px  
+
+## marginRight
+Type: Dimension  
+Default: 0px  
+
+## marginTop
+Type: Dimension  
+Default: 0px  
+
+## marginBottom
+Type: Dimension  
+Default: 0px  
+
+## paddingLeft
+Type: Dimension  
+Default: 0px  
+
+## paddingRight
+Type: Dimension  
+Default: 0px  
+
+## paddingTop
+Type: Dimension  
+Default: 0px  
+
+## paddingBottom
+Type: Dimension  
+Default: 0px  
+
+## color
+Type: Color  
+Default: #ffffffff (white)  
+
+## backgroundImage
+Type: Dimension  
+Default: none
+
+## backgroundColor
+Type: Color  
+Default: #00000000 (transparent)  
