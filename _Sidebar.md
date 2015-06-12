@@ -1,6 +1,6 @@
 ### Styling
-[Stylesheet (.ogs)](Stylesheet)
+* [Stylesheet (.ogs)](Stylesheet)
 
 ### Components
-[Panel](Panel)
-[Button](Button)
+* [Panel](Panel)
+* [Button](Button)
