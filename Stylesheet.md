@@ -42,5 +42,6 @@ This allows for defining a `width` in specific which is the percentage of the `h
 ### Percent of Width (%w)
 This is the same as Percentage of Height except it's of width, see above for more detailed explanation of usage.
 
-
+## Colors
+Color is specified using a hex string with an additional two characters at the end for defining the alpha/opacity. For the color white this would be `#ffffffff`, eight characters long with a full alpha/opacity. If we wanted to have a black color with full alpha/opacity we would write `#000000ff`.
 
