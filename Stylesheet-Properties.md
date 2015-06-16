@@ -55,3 +55,18 @@ Path to the image.
 ## backgroundColor
 Type: Color  
 Default: #00000000 (transparent)  
+
+## font
+Type: String
+Default: none
+Path to TrueType font
+
+## fontSize
+Type: FontSize
+Default: 1.0 (relative)
+Size of font
+
+## fontStyle
+Type: FontStyleType
+Default: normal
+Style of font, examples "normal", "bold", "italic"
